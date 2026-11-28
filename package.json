@@ -14,19 +14,19 @@
     "smoke": "node scripts/smoke-browser.mjs"
   },
   "dependencies": {
-    "framer-motion": "^12.36.0",
+    "framer-motion": "^12.43.0",
     "jsqr": "1.4.0",
     "lucide-react": "^0.577.0",
     "peerjs": "1.5.4",
     "qrcode": "1.5.4",
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4"
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.2.1",
+    "@tailwindcss/vite": "^4.3.3",
     "@vitejs/plugin-react": "^4.7.0",
     "playwright-core": "1.63.0",
     "tailwindcss": "^4.2.1",
-    "vite": "^6.4.1"
+    "vite": "^6.4.3"
   }
 }
